@@ -76,16 +76,6 @@ export const SITE_CONFIG = {
     email: 'adsparkstudio31@gmail.com',
     ctaLabel: 'Contact Us',
     projectTypes: ['Product Ads', 'Fashion', 'Food', 'Tech', 'Other'],
-    socials: [
-      {
-        name: 'Instagram',
-        url: 'https://instagram.com/adsparkstudio',
-      },
-      {
-        name: 'LinkedIn',
-        url: 'https://linkedin.com/company/adsparkstudio',
-      },
-    ],
   },
 
   /**

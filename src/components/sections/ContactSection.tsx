@@ -3,8 +3,6 @@ import {
   AlertCircle,
   ArrowUpRight,
   CheckCircle2,
-  Instagram,
-  Linkedin,
   Mail,
   MessageCircle,
   Send,
@@ -137,30 +135,6 @@ export function ContactSection() {
                 </div>
                 <ArrowUpRight className="w-5 h-5 text-[#D7E2EA]/50 group-hover:text-[#FFB400] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" />
               </a>
-            </div>
-
-            {/* Social Links */}
-            <div className="flex items-center gap-4">
-              <span className="text-xs uppercase tracking-widest text-[#D7E2EA]/55">
-                Follow Us
-              </span>
-              <div className="flex items-center gap-3">
-                {SITE_CONFIG.contact.socials.map((social) => {
-                  const Icon = social.name === 'Instagram' ? Instagram : Linkedin;
-                  return (
-                    <a
-                      key={social.name}
-                      href={social.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={social.name}
-                      className="w-11 h-11 rounded-full border border-[#D7E2EA]/30 text-[#D7E2EA] hover:border-[#FFB400] hover:text-[#FFB400] flex items-center justify-center transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB400]"
-                    >
-                      <Icon className="w-5 h-5" />
-                    </a>
-                  );
-                })}
-              </div>
             </div>
           </FadeIn>
 
